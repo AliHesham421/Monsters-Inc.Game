@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="rootPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="game.gui.controllers.GameController2">
+   <children>
+      <ImageView fitHeight="800.0" fitWidth="1280.0" pickOnBounds="true" preserveRatio="false">
+         <image>
+            <Image url="/game/gui/views/monsters_inc_monsters.jpg" />
+         </image>
+      </ImageView>
+
+      <AnchorPane prefHeight="800.0" prefWidth="1280.0" style="-fx-background-color: rgba(0, 0, 0, 0.75);" />
+
+      <Label layoutX="540.0" layoutY="20.0" style="-fx-font-family: 'Impact'; -fx-font-size: 36px; -fx-font-weight: bold; -fx-effect: dropshadow(gaussian, black, 5, 0.5, 2, 2);" text="MONSTERS INC." textFill="#5dade2" />
+
+      <Label layoutX="560.0" layoutY="70.0" style="-fx-font-family: 'Arial'; -fx-font-size: 18px; -fx-font-weight: bold; -fx-effect: dropshadow(gaussian, black, 5, 0.5, 2, 2);" text="Game Instructions" textFill="#f1c40f" />
+
+      <ScrollPane layoutX="310.0" layoutY="115.0" prefHeight="460.0" prefWidth="660.0"
+                  style="-fx-background: #111111; -fx-background-color: #111111; -fx-border-color: #5dade2; -fx-border-width: 3; -fx-border-radius: 10;"
+                  fitToWidth="true" hbarPolicy="NEVER">
+         <content>
+            <VBox spacing="6" style="-fx-background-color: #111111; -fx-padding: 18;">
+
+               <Label text="══════════════════════════════════════════════════════" style="-fx-text-fill: #5dade2; -fx-font-size: 12px;" />
+               <Label text="        DoorDash ENERGY CHASE  —  TURN SEQUENCE" style="-fx-text-fill: #f1c40f; -fx-font-size: 15px; -fx-font-weight: bold;" />
+               <Label text="══════════════════════════════════════════════════════" style="-fx-text-fill: #5dade2; -fx-font-size: 12px;" />
+
+               <Label text="" />
+
+               <Label text="Each turn follows a strict sequence representing one complete action on the Floor:" style="-fx-text-fill: white; -fx-font-size: 13px;" wrapText="true" maxWidth="620" />
+
+               <Label text="" />
+
+               <Label text="📋  1. POWERUP PHASE  (Optional)" style="-fx-text-fill: #5dade2; -fx-font-size: 14px; -fx-font-weight: bold;" />
+               <Label text="     • Current player may choose to activate their powerup" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="     • Cost: 500 energy" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="     • Effect: Special ability based on monster type" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="🎲  2. DICE ROLL" style="-fx-text-fill: #5dade2; -fx-font-size: 14px; -fx-font-weight: bold;" />
+               <Label text="     • Roll a standard 6-sided dice (1–6)" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="     • The number rolled indicates cells to move forward" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="🚶  3. MOVEMENT ATTEMPT" style="-fx-text-fill: #5dade2; -fx-font-size: 14px; -fx-font-weight: bold;" />
+               <Label text="     • Player attempts to move based on dice roll" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="     • If destination cell is occupied by opponent:" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="          → Move is invalid" style="-fx-text-fill: #f39c12; -fx-font-size: 13px;" />
+               <Label text="          → Player stays at current position" style="-fx-text-fill: #f39c12; -fx-font-size: 13px;" />
+               <Label text="          → Player must roll again (retry the turn)" style="-fx-text-fill: #f39c12; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="✨  4. CELL ACTION" style="-fx-text-fill: #5dade2; -fx-font-size: 14px; -fx-font-weight: bold;" />
+               <Label text="     • If move is valid, player lands on new cell" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="     • Landed cell's special effect activates:" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="          → Doors: Gain / Lose energy" style="-fx-text-fill: #f39c12; -fx-font-size: 13px;" />
+               <Label text="          → Cards: Draw random cards with effects" style="-fx-text-fill: #f39c12; -fx-font-size: 13px;" />
+               <Label text="          → Conveyors: Move forward / backward" style="-fx-text-fill: #f39c12; -fx-font-size: 13px;" />
+               <Label text="          → Contamination: Apply status effects" style="-fx-text-fill: #f39c12; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="🔄  5. BOARD UPDATE" style="-fx-text-fill: #5dade2; -fx-font-size: 14px; -fx-font-weight: bold;" />
+               <Label text="     • Board is updated with new monster positions" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="     • All game state changes are finalized" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="👥  6. TURN SWITCH" style="-fx-text-fill: #5dade2; -fx-font-size: 14px; -fx-font-weight: bold;" />
+               <Label text="     • If win condition not met, turn passes to other player" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="     • If win condition met, game ends" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="══════════════════════════════════════════════════════" style="-fx-text-fill: #5dade2; -fx-font-size: 12px;" />
+               <Label text="                       SPECIAL CELL TYPES" style="-fx-text-fill: #f1c40f; -fx-font-size: 15px; -fx-font-weight: bold;" />
+               <Label text="══════════════════════════════════════════════════════" style="-fx-text-fill: #5dade2; -fx-font-size: 12px;" />
+
+               <Label text="" />
+
+               <Label text="🚪  DOOR CELLS  (+Energy)" style="-fx-text-fill: #5dade2; -fx-font-size: 14px; -fx-font-weight: bold;" />
+               <Label text="     • SCARER Doors: SCARERs gain energy, LAUGHERs lose energy" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="     • LAUGHER Doors: LAUGHERs gain energy, SCARERs lose energy" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="🃏  CARD CELLS  (Random Effects)" style="-fx-text-fill: #5dade2; -fx-font-size: 14px; -fx-font-weight: bold;" />
+               <Label text="     • Position Swap, Super Shield, Small Snatcher" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="     • Sneaky Thief, Contamination Code, 2319 Alert" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="     • Mind Scramble, Total Confusion" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="⚙️  CONVEYOR BELTS" style="-fx-text-fill: #5dade2; -fx-font-size: 14px; -fx-font-weight: bold;" />
+               <Label text="     • Move player forward or backward automatically" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="⚠️  CONTAMINATION SOCK" style="-fx-text-fill: #5dade2; -fx-font-size: 14px; -fx-font-weight: bold;" />
+               <Label text="     • Applies status effects: Confusion, Freeze, Poison" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="══════════════════════════════════════════════════════" style="-fx-text-fill: #5dade2; -fx-font-size: 12px;" />
+               <Label text="                         STATUS EFFECTS" style="-fx-text-fill: #f1c40f; -fx-font-size: 15px; -fx-font-weight: bold;" />
+               <Label text="══════════════════════════════════════════════════════" style="-fx-text-fill: #5dade2; -fx-font-size: 12px;" />
+
+               <Label text="" />
+
+               <Label text="🌀  CONFUSION  — Monster acts as opposite type" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="❄️   FREEZE       — Skip next turn" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="🛡️   SHIELD        — Protects against negative effects" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+               <Label text="💀  POISON       — Lose energy at start of each turn" style="-fx-text-fill: #dddddd; -fx-font-size: 13px;" />
+
+               <Label text="" />
+
+               <Label text="══════════════════════════════════════════════════════" style="-fx-text-fill: #5dade2; -fx-font-size: 12px;" />
+               <Label text="                      WINNING CONDITIONS" style="-fx-text-fill: #f1c40f; -fx-font-size: 15px; -fx-font-weight: bold;" />
+               <Label text="══════════════════════════════════════════════════════" style="-fx-text-fill: #5dade2; -fx-font-size: 12px;" />
+
+               <Label text="" />
+
+               <Label text="🏆  Reach cell 99 (Touchdown Zone) — Instant Victory!" style="-fx-text-fill: #2ecc71; -fx-font-size: 13px; -fx-font-weight: bold;" />
+               <Label text="🏆  Reduce opponent's energy to 0" style="-fx-text-fill: #2ecc71; -fx-font-size: 13px; -fx-font-weight: bold;" />
+               <Label text="🏆  Reach 100 energy before your opponent" style="-fx-text-fill: #2ecc71; -fx-font-size: 13px; -fx-font-weight: bold;" />
+
+               <Label text="" />
+
+               <Label text="══════════════════════════════════════════════════════" style="-fx-text-fill: #5dade2; -fx-font-size: 12px;" />
+               <Label text="                  GOOD LUCK, MONSTERS! 👾" style="-fx-text-fill: #f1c40f; -fx-font-size: 15px; -fx-font-weight: bold;" />
+               <Label text="══════════════════════════════════════════════════════" style="-fx-text-fill: #5dade2; -fx-font-size: 12px;" />
+
+            </VBox>
+         </content>
+      </ScrollPane>
+
+      <Button fx:id="proceedButton" layoutX="310.0" layoutY="590.0" mnemonicParsing="false" onAction="#switchToMain3" prefHeight="55.0" prefWidth="660.0" style="-fx-background-color: linear-gradient(to right, #5dade2, #8e44ad); -fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold; -fx-background-radius: 25; -fx-cursor: hand; -fx-effect: dropshadow(gaussian, black, 10, 0.5, 0, 3);" text="🚪 Proceed To Game 🚪" />
+   </children>
+</AnchorPane>
