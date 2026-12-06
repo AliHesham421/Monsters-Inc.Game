@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b31fb2a7-94c9-46f3-a0a0-f0f04af51e01" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Game.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cards.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cells.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/monsters.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/Board.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/Constants.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/Game.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/Role.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cards/Card.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cards/ConfusionCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cards/EnergyStealCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cards/ShieldCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cards/StartOverCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cards/SwapperCard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cells/CardCell.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cells/Cell.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cells/ContaminationSock.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cells/ConveyorBelt.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cells/DoorCell.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cells/MonsterCell.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/cells/TransportCell.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/dataloader/DataLoader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/exceptions/GameActionException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/exceptions/InvalidCSVFormat.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/exceptions/InvalidMoveException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/exceptions/InvalidTurnException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/exceptions/OutOfEnergyException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/interfaces/CanisterModifier.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/monsters/Dasher.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/monsters/Dynamo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/monsters/Monster.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/monsters/MultiTasker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/engine/monsters/Schemer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/MainApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/controllers/GameController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/controllers/GameController2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/controllers/GameController3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/controllers/frontController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/audio/Monsters_Inc_theme.mp3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/belt.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/card.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/confusion1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/door.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/finalDoor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/front.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/front.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/images.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/main.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/main2.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/main3.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/mcell.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/mcell2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/mcell3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/mcell4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/mcell5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/mcell6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/monster.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/monsters_inc_monsters.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/monstersinc.animationGIFbyDisneyPixar.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/opponentMonster.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/over.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/power.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/shield.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/sock.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/steal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/swap.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/gui/views/unavaivlabledoor.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/tests/Milestone1PrivateTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/tests/Milestone1PublicTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/tests/Milestone2PrivateTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/game/tests/Milestone2PublicTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExportToHTMLSettings">
+    <option name="OUTPUT_DIRECTORY" value="$PROJECT_DIR$/../Game\exportToHTML" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Enum" />
+        <option value="Exception" />
+        <option value="FxmlFile" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3ADgp87JRaQR7ceoF2hBXcDkTBN" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Game.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.MainApp.executor": "Run",
+    "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.Milestone1PrivateTests.executor": "Run",
+    "JUnit.Milestone1PublicTests.executor": "Run",
+    "JUnit.Milestone1PublicTests.testBoardInstanceVariableCardsIsPublic.executor": "Debug",
+    "JUnit.Milestone1PublicTests.testEnergyShouldNotBeNegative.executor": "Run",
+    "JUnit.Milestone1PublicTests.testGameConstructorInitializationUsingReadCSVWithLaugherRole.executor": "Run",
+    "JUnit.Milestone1PublicTests.testPositionShouldNotBeGreaterThan99.executor": "Run",
+    "JUnit.Milestone2PrivateTests.executor": "Run",
+    "JUnit.Milestone2PublicTests.executor": "Run",
+    "JUnit.Milestone2PublicTests.testCardCellOnLandDrawsCardAndAppliesEffect.executor": "Debug",
+    "JUnit.Milestone2PublicTests.testDoorCellOnLandMethodWhenDoorIsNotActivatedLandingMonsterOfDifferentRoleWithoutShield.executor": "Debug",
+    "JUnit.Milestone2PublicTests.testDoorCellOnLandMethodWhenDoorIsNotActivatedLandingMonsterOfSameRoleWithShield.executor": "Debug",
+    "JUnit.Milestone2PublicTests.testGameCheckWinConditionNotAWinThirdCase.executor": "Run",
+    "JUnit.Milestone2PublicTests.testGameConstructorRemovesPlayerAndOpponentFromStationedMonsters.executor": "Run",
+    "JUnit.Milestone2PublicTests.testInitializeBoardLogicOddCellsContentPlacement.executor": "Debug",
+    "Maven.Game [clean].executor": "Run",
+    "Maven.Game [compile].executor": "Run",
+    "Maven.Game [install].executor": "Run",
+    "Maven.Game [javafx:run].executor": "Run",
+    "Maven.Game [org.apache.maven.plugins:maven-clean-plugin:3.2.0:clean].executor": "Run",
+    "Maven.Game [org.openjfx:javafx-maven-plugin:0.0.8:run].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/aliel/Game/src",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/aliel/Game/src/Main.java",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.43218392",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.runner",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\aliel\Game\src" />
+      <recent name="C:\Users\aliel\Game\src\game\gui\views\audio" />
+      <recent name="C:\Users\aliel\Game\src\game\gui\views" />
+      <recent name="C:\Users\aliel\Game\src\game\gui\views\images" />
+      <recent name="C:\Users\aliel\Game\src\game\engine\cards" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\aliel\Game\src\main\resources" />
+      <recent name="C:\Users\aliel\Game\src\main\java" />
+      <recent name="C:\Users\aliel\Game\src\game\gui\views" />
+      <recent name="C:\Users\aliel\Game\src\game\gui\views\images" />
+      <recent name="C:\Users\aliel\Game\src\game\tests" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Maven.Game [javafx:run]">
+    <configuration name="Game" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="game.gui.MainApp" />
+      <module name="Game" />
+      <option name="VM_PARAMETERS" value="--module-path C:\Users\aliel\.m2\repository\org\openjfx\javafx-controls\21;C:\Users\aliel\.m2\repository\org\openjfx\javafx-fxml\21;C:\Users\aliel\.m2\repository\org\openjfx\javafx-graphics\21;C:\Users\aliel\.m2\repository\org\openjfx\javafx-base\21;C:\Users\aliel\.m2\repository\org\openjfx\javafx-media\21 --add-modules javafx.controls,javafx.fxml,javafx.media" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Game [javafx:run]" type="MavenRunConfiguration" factoryName="Maven" nameIsGenerated="true">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="javafx:run" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="Application.Game" />
+      <item itemvalue="Maven.Game [javafx:run]" />
+    </list>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.27812.49" />
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-IU-251.27812.49" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b31fb2a7-94c9-46f3-a0a0-f0f04af51e01" name="Changes" comment="" />
+      <created>1772132741260</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1772132741260</updated>
+      <workItem from="1772132742440" duration="6328000" />
+      <workItem from="1772194406693" duration="16884000" />
+      <workItem from="1772621127930" duration="300000" />
+      <workItem from="1772622332445" duration="18525000" />
+      <workItem from="1773422859621" duration="46000" />
+      <workItem from="1774220204929" duration="84000" />
+      <workItem from="1774296575423" duration="1000" />
+      <workItem from="1774390575053" duration="23000" />
+      <workItem from="1774826151108" duration="622000" />
+      <workItem from="1775444265005" duration="38106000" />
+      <workItem from="1776328991699" duration="64793000" />
+      <workItem from="1776798519026" duration="2099000" />
+      <workItem from="1777055559593" duration="1155000" />
+      <workItem from="1777300735315" duration="4055000" />
+      <workItem from="1777548034499" duration="603000" />
+      <workItem from="1777555530946" duration="754000" />
+      <workItem from="1777725878003" duration="690000" />
+      <workItem from="1777904513757" duration="2294000" />
+      <workItem from="1778192439600" duration="593000" />
+      <workItem from="1778193139394" duration="50822000" />
+      <workItem from="1778658915482" duration="67302000" />
+      <workItem from="1779117311286" duration="533000" />
+      <workItem from="1779117861411" duration="12507000" />
+      <workItem from="1779452573712" duration="245000" />
+      <workItem from="1779453512702" duration="601000" />
+      <workItem from="1779482103663" duration="15000" />
+      <workItem from="1779996370409" duration="20000" />
+      <workItem from="1780159100906" duration="6000" />
+      <workItem from="1796555819218" duration="28000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/game/tests/Milestone1PublicTests.java</url>
+          <line>1690</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/game/tests/Milestone2PublicTests.java</url>
+          <line>2871</line>
+          <option name="timeStamp" value="16" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/game/tests/Milestone2PublicTests.java</url>
+          <line>2455</line>
+          <option name="timeStamp" value="18" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/game/tests/Milestone2PublicTests.java</url>
+          <line>2479</line>
+          <option name="timeStamp" value="20" />
+        </line-breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.IndexOutOfBoundsException" package="java.lang" />
+          <option name="timeStamp" value="7" />
+        </breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="game.engine.exceptions.OutOfEnergyException" package="game.engine.exceptions" />
+          <option name="timeStamp" value="21" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+    <watches-manager>
+      <configuration name="JUnit">
+        <watch expression="this" />
+        <watch expression="allMonsters" language="JAVA" />
+        <watch expression="allMonsters" language="JAVA" />
+        <watch expression="allMonsters" language="JAVA" />
+        <watch expression="allMonsters" language="JAVA" />
+        <watch expression="getPlayer" />
+        <watch expression="landingMonster" />
+        <watch expression="opponentPlayer" />
+      </configuration>
+    </watches-manager>
+  </component>
+</project>
